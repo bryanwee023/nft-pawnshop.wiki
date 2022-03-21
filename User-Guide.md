@@ -1,5 +1,3 @@
-# User Guide
-
 _What does this smart contract do?_
 
 The smart contract serves as a trustless pawnshop that facilitates NFT-based P2P lending. Users can:
