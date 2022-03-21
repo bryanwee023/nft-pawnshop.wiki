@@ -1,5 +1,3 @@
-# Testing Guide
-
 The project only supports unit tests and manual testing (with near-cli).
 Simulation tests will be added after cross-contract compilation is supported in Apple M1 chips. See [this issue](https://github.com/near/nearcore/issues/3803) for more information.
 
