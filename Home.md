@@ -4,9 +4,9 @@ A [Near smart contract] written in [Rust] for an app that uses NFTs to facilitat
 
 ### Table of Contents
 
-1. [User Guide](UserGuide.html)
-2. [Developer Guide](DeveloperGuide.html)
-3. [Testing Guide](TestingGuide.html)
+1. [[User Guide]]
+2. [[Developer Guide]]
+3. [[Testing Guide]]
 
 [Near smart contract]: https://docs.near.org/docs/develop/contracts/overview
 [Rust]: https://www.rust-lang.org/
