@@ -1,5 +1,3 @@
-W## NFT Pawnshop
-
 A [Near smart contract] written in [Rust] for an app that uses NFTs to facilitate P2P lending. NFT owners can use their NFTs as collateral to request for loans. Lenders can accept loan conditions at an agreed interest rate and due date.
 
 ### Table of Contents
