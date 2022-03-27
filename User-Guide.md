@@ -8,8 +8,6 @@ The smart contract serves as a trustless pawnshop that facilitates NFT-based P2P
 
 The smart contract does not have a frontend yet, hence users will have to call contract code directly (e.g. through [near-cli]).
 
-{:toc}
-
 ## Quick Start
 
 In P2P lending, users can act as borrowers, or brokers (lenders).
